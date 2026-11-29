@@ -20,3 +20,4 @@ Adobe Suite · Claude Code · Antigravity · Power Automate · Copilot Studio ·
 **Find me**
 
 [Website](https://legendesamuel.github.io/Seelig-Designs/)
+<!-- Test der Kommandozentrale -->
